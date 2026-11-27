@@ -60,8 +60,8 @@ function slugify(str) {
     .trim() 
     .replace(/\s+/g, '-') 
     .replace(/&/g, '-and-') 
-    .replace(/[^\w\-]+/g, '') // Remove all non-word characters except for -
-    .replace(/\-\-+/g, '-') // Replace multiple - with single -
+    .replace(/[^\w\-]+/g, '')
+    .replace(/\-\-+/g, '-')
 }
 
 function createHeading(level) {

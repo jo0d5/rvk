@@ -61,7 +61,7 @@ export default async function Blog(props: { params: Promise<{ slug: string }> })
   }
 
   return (
-    <section>
+    <section className="pagehead">
       <script
         type="application/ld+json"
         suppressHydrationWarning
@@ -79,16 +79,16 @@ export default async function Blog(props: { params: Promise<{ slug: string }> })
             url: `${baseUrl}/blog/${post.slug}`,
             author: {
               '@type': 'Person',
-              name: 'My Portfolio',
+              name: 'efe',
             },
           }),
         }}
       />
-      <h1 className="title font-semibold text-2xl tracking-tighter">
+      <h1 className="title">
         {post.metadata.title}
       </h1>
-      <div className="flex justify-between items-center mt-2 mb-8 text-sm">
-        <p className="text-sm text-neutral-600 dark:text-neutral-400">
+      <div className="postmeta">
+        <p className="addr">
           {formatDate(post.metadata.publishedAt)}
         </p>
       </div>

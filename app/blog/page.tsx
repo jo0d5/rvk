@@ -7,8 +7,9 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <section>
-      <h1 className="font-semibold text-2xl mb-8 tracking-tighter">rvk blog.</h1>
+    <section className="pagehead">
+      <h1>rvk blog.</h1>
+      <p className="lede">everything i&apos;ve written, newest first.</p>
       <BlogPosts />
     </section>
   )

@@ -31,7 +31,7 @@ function getMDXFiles(dir) {
 }
 
 function readMDXFile(filePath) {
-  let rawContent = fs.readFileSync(filePath, 'utf-8')
+  let rawContent = fs.readFileSync(filePath, 'utf-8').replace(/\r\n/g, '\n')
   return parseFrontmatter(rawContent)
 }
 
